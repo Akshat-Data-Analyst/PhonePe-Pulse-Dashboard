@@ -53,7 +53,7 @@ Year, Quarter, State, Transaction Type, Mobile Brand
 - Mobile brand data is available only up to Q1 2022
 - Registered users are cumulative, so the dashboard uses the latest quarter
 
-## Dashboard Images
+## Dashboard.png (https://github.com/Akshat-Data-Analyst/PhonePe-Pulse-Dashboard/tree/main/Images)
 1. [Overview](https://drive.google.com/file/d/1tQzXECQL5jygyeDnvJdKl04fDiwF3D4m/view?usp=sharing)
 2. [Transactions](https://drive.google.com/file/d/1YWG-e1kOv9U_IrxEd5JK6ZMih0d6cd87/view?usp=sharing)
 3. [Users](https://drive.google.com/file/d/1mOiC7u7ouj6fC5Di6DUzYtQKoiYG6hOw/view?usp=sharing)
