@@ -12,21 +12,11 @@ territories. It uses a geo map, KPIs and growth metrics (YoY, QoQ, CAGR).
 - Power BI Desktop
 - Power Query (data cleaning)
 - DAX (measures)
+- Data Visualization
 - Data source: PhonePe Pulse
 
 ## Dataset
-Six CSV files in the `data/` folder:
-
 (https://drive.google.com/drive/folders/1qr6s-tULqEoEh01Bc7RLxzTVbQ54YPUi?usp=sharing)
-
-| File | What it has |
-|------|-------------|
-| aggregated_transaction.csv | Transactions by state and payment type |
-| aggregated_user.csv | Users by state and mobile brand |
-| map_transaction.csv | Transactions by state and district |
-| map_user.csv | Registered users by state and district |
-| top_transaction.csv | Top districts by transactions |
-| top_user.csv | Top districts by users |
 
 ## Data Preparation
 - Removed the extra index column from every table
@@ -74,7 +64,7 @@ Year, Quarter, State, Transaction Type, Mobile Brand [add any others you built]
 3. If asked, point the data source to the `data/` folder and click Refresh
 
 ## Author
-[Akshat Jain]- (linkedin.com/in/akshat-jain-a36a7b28b)
+[Akshat Jain] - (linkedin.com/in/akshat-jain-a36a7b28b)
 
 ## Acknowledgement
 Data is from PhonePe Pulse. This is a learning project.
