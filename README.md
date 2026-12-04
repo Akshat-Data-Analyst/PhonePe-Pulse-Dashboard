@@ -66,9 +66,6 @@ Year, Quarter, State, Transaction Type, Mobile Brand [add any others you built]
 ![Transactions](https://drive.google.com/file/d/1YWG-e1kOv9U_IrxEd5JK6ZMih0d6cd87/view?usp=sharing)
 ![Users](https://drive.google.com/file/d/1mOiC7u7ouj6fC5Di6DUzYtQKoiYG6hOw/view?usp=sharing)
 
-## Video Walkthrough
-https://drive.google.com/file/d/1HE8YbRzfRStTPpXNeYMWOipW3uUlf00n/view?usp=sharing
-
 ## How to Use
 1. Download the repository
 2. Open `PhonePe_Pulse_Dashboard.pbix` in Power BI Desktop
