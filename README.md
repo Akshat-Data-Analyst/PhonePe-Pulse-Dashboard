@@ -62,9 +62,9 @@ Year, Quarter, State, Transaction Type, Mobile Brand [add any others you built]
 - Registered users are cumulative, so the dashboard uses the latest quarter
 
 ## Screenshots
-![Overview](https://drive.google.com/file/d/1tQzXECQL5jygyeDnvJdKl04fDiwF3D4m/view?usp=sharing)
-![Transactions](https://drive.google.com/file/d/1YWG-e1kOv9U_IrxEd5JK6ZMih0d6cd87/view?usp=sharing)
-![Users](https://drive.google.com/file/d/1mOiC7u7ouj6fC5Di6DUzYtQKoiYG6hOw/view?usp=sharing)
+1. [Overview](https://drive.google.com/file/d/1tQzXECQL5jygyeDnvJdKl04fDiwF3D4m/view?usp=sharing)
+2. [Transactions](https://drive.google.com/file/d/1YWG-e1kOv9U_IrxEd5JK6ZMih0d6cd87/view?usp=sharing)
+3. [Users](https://drive.google.com/file/d/1mOiC7u7ouj6fC5Di6DUzYtQKoiYG6hOw/view?usp=sharing)
 
 ## How to Use
 1. Download the repository
@@ -72,7 +72,7 @@ Year, Quarter, State, Transaction Type, Mobile Brand [add any others you built]
 3. If asked, point the data source to the `data/` folder and click Refresh
 
 ## Author
-Akshat Jain - linkedin.com/in/akshat-jain-a36a7b28b
+[Akshat Jain]- (linkedin.com/in/akshat-jain-a36a7b28b)
 
 ## Acknowledgement
 Data is from PhonePe Pulse. This is a learning project.
