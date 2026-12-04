@@ -64,7 +64,11 @@ Year, Quarter, State, Transaction Type, Mobile Brand [add any others you built]
 3. If asked, point the data source to the `data/` folder and click Refresh
 
 ## Author
-[Akshat Jain] - (linkedin.com/in/akshat-jain-a36a7b28b)
+
+**Akshat Jain**
+
+- LinkedIn: (https://www.linkedin.com/in/akshat-jain-a36a7b28b/)
+- GitHub: (https://github.com/Akshat-Data-Analyst)
 
 ## Acknowledgement
 Data is from PhonePe Pulse. This is a learning project.
