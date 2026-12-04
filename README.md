@@ -17,6 +17,8 @@ territories. It uses a geo map, KPIs and growth metrics (YoY, QoQ, CAGR).
 ## Dataset
 Six CSV files in the `data/` folder:
 
+(https://drive.google.com/drive/folders/1qr6s-tULqEoEh01Bc7RLxzTVbQ54YPUi?usp=sharing)
+
 | File | What it has |
 |------|-------------|
 | aggregated_transaction.csv | Transactions by state and payment type |
@@ -35,9 +37,9 @@ Six CSV files in the `data/` folder:
   so one slicer filters the whole report
 
 ## Dashboard Pages
-1. **Overview** - KPI cards, state-wise geo map, quarterly trend, Top 10 states
-2. **Transactions** - payment type mix, value by year, top 10 states by payment type, average ticket size
-3. **Users** - registered users growth, top mobile brands, state-wise users map, transactions per user
+1. Overview - KPI cards, state-wise geo map, quarterly trend, Top 10 states
+2. Transactions - payment type mix, value by year, top 10 states by payment type, average ticket size
+3. Users - registered users growth, top mobile brands, state-wise users map, transactions per user
 
 ## Key Measures (DAX)
 - Total Transactions, Total Amount, Avg Transaction Value
@@ -61,7 +63,7 @@ Year, Quarter, State, Transaction Type, Mobile Brand [add any others you built]
 - Mobile brand data is available only up to Q1 2022
 - Registered users are cumulative, so the dashboard uses the latest quarter
 
-## Screenshots
+## Images
 1. [Overview](https://drive.google.com/file/d/1tQzXECQL5jygyeDnvJdKl04fDiwF3D4m/view?usp=sharing)
 2. [Transactions](https://drive.google.com/file/d/1YWG-e1kOv9U_IrxEd5JK6ZMih0d6cd87/view?usp=sharing)
 3. [Users](https://drive.google.com/file/d/1mOiC7u7ouj6fC5Di6DUzYtQKoiYG6hOw/view?usp=sharing)
