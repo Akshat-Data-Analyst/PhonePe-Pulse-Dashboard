@@ -72,15 +72,21 @@ Year, Quarter, State, Transaction Type, Mobile Brand
 
 ## Repository Structure
 
+```text
 PhonePe-Pulse-Dashboard/
 │
-├── Data
+├── Data/
+│   
+│
 ├── Images/
 │   ├── overview.png
 │   ├── transactions.png
 │   └── users.png
+│
 ├── Phonepe Pulse Dashboard.pbix
+│
 └── README.md
+```
 
 ## Acknowledgement
 Data is from PhonePe Pulse. This is a learning project.
