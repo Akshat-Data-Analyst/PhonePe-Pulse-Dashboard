@@ -38,7 +38,7 @@ territories. It uses a geo map, KPIs and growth metrics (YoY, QoQ, CAGR).
 - Transactions per User
 
 ## Filters (Dropdowns)
-Year, Quarter, State, Transaction Type, Mobile Brand [add any others you built]
+Year, Quarter, State, Transaction Type, Mobile Brand 
 
 ## Key Insights
 - Total transaction value is about 121 trillion rupees from about 72 billion transactions
